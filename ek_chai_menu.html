@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EK CHAI Pyar Se - Menu</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fff8f0;
+        margin: 0;
+        padding: 0;
+        color: #4b2e2e;
+    }
+    header {
+        background-color: #d2691e;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        font-size: 1.5em;
+        font-weight: bold;
+    }
+    .menu {
+        max-width: 800px;
+        margin: auto;
+        padding: 20px;
+    }
+    h2 {
+        border-bottom: 2px solid #d2691e;
+        padding-bottom: 5px;
+        margin-top: 30px;
+    }
+    .item {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px solid #ddd;
+    }
+    button {
+        background-color: #d2691e;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    button:hover {
+        background-color: #a0522d;
+    }
+    .cart {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background-color: white;
+        border-top: 2px solid #d2691e;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+    <header>🍵 EK CHAI Pyar Se - Online Menu</header>
+    <div class="menu">
+        <h2>Tea</h2>
+        <div class="item"><span>Masala Chai</span><span>₹30 <button onclick="addToCart(30)">Add</button></span></div>
+        <div class="item"><span>Adrak Chai</span><span>₹35 <button onclick="addToCart(35)">Add</button></span></div>
+        <div class="item"><span>Elaichi Chai</span><span>₹35 <button onclick="addToCart(35)">Add</button></span></div>
+        <div class="item"><span>Cutting Chai</span><span>₹25 <button onclick="addToCart(25)">Add</button></span></div>
+        <div class="item"><span>Tandoori Chai</span><span>₹45 <button onclick="addToCart(45)">Add</button></span></div>
+        <div class="item"><span>Tulsi Chai</span><span>₹35 <button onclick="addToCart(35)">Add</button></span></div>
+        <div class="item"><span>Lemon Tea</span><span>₹30 <button onclick="addToCart(30)">Add</button></span></div>
+        <div class="item"><span>Green Tea</span><span>₹35 <button onclick="addToCart(35)">Add</button></span></div>
+        <div class="item"><span>Kashmiri Kahwa</span><span>₹50 <button onclick="addToCart(50)">Add</button></span></div>
+
+        <h2>Coffee</h2>
+        <div class="item"><span>Filter Coffee</span><span>₹40 <button onclick="addToCart(40)">Add</button></span></div>
+        <div class="item"><span>Cappuccino</span><span>₹55 <button onclick="addToCart(55)">Add</button></span></div>
+        <div class="item"><span>Cold Coffee</span><span>₹60 <button onclick="addToCart(60)">Add</button></span></div>
+        <div class="item"><span>Espresso</span><span>₹45 <button onclick="addToCart(45)">Add</button></span></div>
+        <div class="item"><span>Mocha</span><span>₹65 <button onclick="addToCart(65)">Add</button></span></div>
+        <div class="item"><span>Hazelnut Coffee</span><span>₹70 <button onclick="addToCart(70)">Add</button></span></div>
+
+        <h2>Cookies</h2>
+        <div class="item"><span>Butter Cookies (2 pcs)</span><span>₹25 <button onclick="addToCart(25)">Add</button></span></div>
+        <div class="item"><span>Choco Chip Cookies (2 pcs)</span><span>₹30 <button onclick="addToCart(30)">Add</button></span></div>
+        <div class="item"><span>Oats & Honey Cookies (2 pcs)</span><span>₹30 <button onclick="addToCart(30)">Add</button></span></div>
+        <div class="item"><span>Coconut Cookies (2 pcs)</span><span>₹25 <button onclick="addToCart(25)">Add</button></span></div>
+
+        <h2>Biscuits</h2>
+        <div class="item"><span>Parle-G Pack</span><span>₹20 <button onclick="addToCart(20)">Add</button></span></div>
+        <div class="item"><span>Marie Gold Pack</span><span>₹20 <button onclick="addToCart(20)">Add</button></span></div>
+        <div class="item"><span>Bourbon (Small)</span><span>₹25 <button onclick="addToCart(25)">Add</button></span></div>
+        <div class="item"><span>Good Day Cashew Pack</span><span>₹30 <button onclick="addToCart(30)">Add</button></span></div>
+    </div>
+
+    <div class="cart">
+        🛒 Cart Total: ₹<span id="total">0</span>
+    </div>
+
+<script>
+    let cartTotal = 0;
+    function addToCart(price) {
+        cartTotal += price;
+        document.getElementById('total').innerText = cartTotal;
+    }
+</script>
+</body>
+</html>
